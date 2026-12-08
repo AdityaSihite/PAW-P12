@@ -16,8 +16,8 @@ try:
         print(f"- [{mk.id}] {mk.kode}: {mk.nama} ({mk.sks} SKS)")
 
     # 2. Tambah satu mata kuliah dengan db.commit()
-    mk_baru = Matkul(kode="IF25-22031", nama="Kecerdasan Buatan", sks=3)
-    #db.add(mk_baru)
+    mk_baru = Matkul(kode="IF25-22030", nama="Kecerdasan Buatan", sks=3)
+    db.add(mk_baru)
     db.commit()
     print("\nBerhasil menyimpan IF25-22030 dengan db.commit().")
 finally:
